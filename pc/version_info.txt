@@ -15,12 +15,12 @@ VSVersionInfo(
         StringTable(
           '040904B0',
           [
-            StringStruct('CompanyName', 'JoyRelay'),
-            StringStruct('FileDescription', 'JoyRelay'),
+            StringStruct('CompanyName', 'PadBridge'),
+            StringStruct('FileDescription', 'PadBridge'),
             StringStruct('FileVersion', '0.5'),
-            StringStruct('InternalName', 'JoyRelay'),
-            StringStruct('OriginalFilename', 'JoyRelay.exe'),
-            StringStruct('ProductName', 'JoyRelay'),
+            StringStruct('InternalName', 'PadBridge'),
+            StringStruct('OriginalFilename', 'PadBridge.exe'),
+            StringStruct('ProductName', 'PadBridge'),
             StringStruct('ProductVersion', '0.5')
           ]
         )

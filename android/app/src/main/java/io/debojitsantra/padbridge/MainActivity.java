@@ -139,12 +139,12 @@ public class MainActivity extends Activity {
         connection.addView(Ui.caption(this, "Connection"));
 
         ipField = field("PC IP address (e.g. 192.168.1.20)");
-        ipField.setText(getSharedPreferences("joyrelay", Context.MODE_PRIVATE)
+        ipField.setText(getSharedPreferences("padbridge", Context.MODE_PRIVATE)
                 .getString("ip", ""));
         connection.addView(ipField, lp(-1, -2, 10));
 
         portField = field("Port");
-        portField.setText(getSharedPreferences("joyrelay", Context.MODE_PRIVATE)
+        portField.setText(getSharedPreferences("padbridge", Context.MODE_PRIVATE)
                 .getString("port", "47500"));
         portField.setInputType(InputType.TYPE_CLASS_NUMBER);
         connection.addView(portField, lp(-1, -2, 8));
@@ -236,7 +236,7 @@ public class MainActivity extends Activity {
             return;
         }
 
-        getSharedPreferences("joyrelay", 0).edit()
+        getSharedPreferences("padbridge", 0).edit()
                 .putString("ip", ip)
                 .putString("port", String.valueOf(port))
                 .apply();

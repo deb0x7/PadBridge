@@ -46,7 +46,7 @@ Requires Python 3.9+ with tkinter (included with the python.org installer; on De
 
 ```sh
 pip install -r pc/requirements.txt                 # Windows: vgamepad. Linux: evdev.
-python pc/joyrelay_gui.py                          # with a window
+python pc/padbridge_gui.py                         # with a window
 python pc/receiver.py --allow 192.168.1.50         # headless; --port and --allow are optional
 ```
 
@@ -64,7 +64,7 @@ cd pc
 python build.py
 ```
 
-Output goes to `pc/dist/`: `JoyRelay.exe` on Windows or a standalone `JoyRelay` executable on Linux.
+Output goes to `pc/dist/`: `PadBridge.exe` on Windows or a standalone `PadBridge` executable on Linux.
 
 ### Android app
 
