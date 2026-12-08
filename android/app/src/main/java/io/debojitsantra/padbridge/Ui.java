@@ -1,4 +1,4 @@
-package io.github.debojitsantra.joyrelay;
+package io.debojitsantra.padbridge;
 
 import android.content.Context;
 import android.content.res.ColorStateList;

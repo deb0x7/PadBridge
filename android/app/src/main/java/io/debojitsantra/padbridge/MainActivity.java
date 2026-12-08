@@ -1,4 +1,4 @@
-package io.github.debojitsantra.joyrelay;
+package io.debojitsantra.padbridge;
 
 import android.Manifest;
 import android.app.Activity;
@@ -151,7 +151,7 @@ public class MainActivity extends Activity {
 
         TextView help = Ui.text(
                 this,
-                "Keep JoyRelay open while streaming so Android can deliver controller input. "
+                "Keep PadBridge open while streaming so Android can deliver controller input. "
                         + "The screen stays on while this app is open.",
                 11,
                 C.MUTED,

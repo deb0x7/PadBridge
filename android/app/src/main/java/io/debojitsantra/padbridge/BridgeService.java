@@ -1,4 +1,4 @@
-package io.github.debojitsantra.joyrelay;
+package io.debojitsantra.padbridge;
 
 import android.app.Notification;
 import android.app.NotificationChannel;
@@ -13,10 +13,10 @@ import android.os.IBinder;
 import android.os.Looper;
 
 public class BridgeService extends Service {
-    static final String ACTION_START = "io.github.debojitsantra.joyrelay.START";
-    static final String ACTION_STOP = "io.github.debojitsantra.joyrelay.STOP";
+    static final String ACTION_START = "io.debojitsantra.padbridge.START";
+    static final String ACTION_STOP = "io.debojitsantra.padbridge.STOP";
 
-    private static final String CHANNEL = "joyrelay";
+    private static final String CHANNEL = "padbridge";
     private static final int ID = 1;
 
     private final Handler ui = new Handler(Looper.getMainLooper());
@@ -76,7 +76,7 @@ public class BridgeService extends Service {
     private void createChannel() {
         NotificationChannel channel = new NotificationChannel(
                 CHANNEL,
-                "JoyRelay connection",
+                "PadBridge connection",
                 NotificationManager.IMPORTANCE_LOW
         );
         getSystemService(NotificationManager.class).createNotificationChannel(channel);
@@ -113,7 +113,7 @@ public class BridgeService extends Service {
 
         return new Notification.Builder(this, CHANNEL)
                 .setSmallIcon(R.drawable.ic_stat_bridge)
-                .setContentTitle("JoyRelay - Streaming")
+                .setContentTitle("PadBridge - Streaming")
                 .setContentText(Bridge.host + ":" + Bridge.port + "  |  " + latency)
                 .setColor(C.ACCENT)
                 .setOngoing(true)

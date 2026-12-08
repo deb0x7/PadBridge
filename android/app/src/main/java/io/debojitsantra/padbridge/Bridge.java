@@ -1,4 +1,4 @@
-package io.github.debojitsantra.joyrelay;
+package io.debojitsantra.padbridge;
 
 import android.content.Context;
 import android.net.wifi.WifiManager;
@@ -69,7 +69,7 @@ final class Bridge {
         WifiManager wifiManager = (WifiManager) app.getSystemService(Context.WIFI_SERVICE);
         wifiLock = wifiManager.createWifiLock(
                 WifiManager.WIFI_MODE_FULL_LOW_LATENCY,
-                "joyrelay"
+                "padbridge"
         );
         wifiLock.setReferenceCounted(false);
         wifiLock.acquire();

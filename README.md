@@ -77,7 +77,7 @@ gradle assembleDebug
 
 The APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`.
 
-For how the pieces fit together, see [docs/DESIGN.md](docs/DESIGN.md).
+For how the pieces fit together, see [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Security
 

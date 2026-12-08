@@ -1,4 +1,4 @@
-# JoyRelay design
+# PadBridge architecture
 
 This document describes the implementation in this repository.
 
@@ -135,11 +135,11 @@ of the state; neither is a controller image streamed over the network.
 
 | Path                                                                   | Responsibility                                                              |
 | ---------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| `android/app/src/main/java/io/github/debojitsantra/joyrelay/MainActivity.java`  | Android UI, controller event capture, normalization, phone simulation       |
-| `android/app/src/main/java/io/github/debojitsantra/joyrelay/Bridge.java`        | Shared bridge state, lifecycle, Wi-Fi lock, rates and RTT history           |
-| `android/app/src/main/java/io/github/debojitsantra/joyrelay/BridgeService.java` | Foreground service and persistent notification                              |
-| `android/app/src/main/java/io/github/debojitsantra/joyrelay/UdpSender.java`     | Queued UDP state packets and ping echo handling                             |
-| `android/app/src/main/java/io/github/debojitsantra/joyrelay/Views.java`         | Android controller simulation and latency graph                             |
+| `android/app/src/main/java/io/debojitsantra/padbridge/MainActivity.java`  | Android UI, controller event capture, normalization, phone simulation       |
+| `android/app/src/main/java/io/debojitsantra/padbridge/Bridge.java`        | Shared bridge state, lifecycle, Wi-Fi lock, rates and RTT history           |
+| `android/app/src/main/java/io/debojitsantra/padbridge/BridgeService.java` | Foreground service and persistent notification                              |
+| `android/app/src/main/java/io/debojitsantra/padbridge/UdpSender.java`     | Queued UDP state packets and ping echo handling                             |
+| `android/app/src/main/java/io/debojitsantra/padbridge/Views.java`         | Android controller simulation and latency graph                             |
 | `pc/joyrelay_core.py`                                                  | Packet parser, receiver, timeout handling, and platform backends            |
 | `pc/joyrelay_gui.py`                                                   | Desktop GUI, tray behavior, single-instance lock, PC simulation             |
 | `pc/receiver.py`                                                       | Headless PC receiver entry point                                            |
